@@ -15,34 +15,42 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         appBar: AppBar(
           title: const Text("Tugas Mobile Azriel"),
-          backgroundColor: Colors.blueAccent,
+          backgroundColor: Colors.blue.shade800,
+          foregroundColor: Colors.white,
         ),
         body: Center(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: const [
-              Icon(
-                Icons.person, 
-                size: 80, 
-                color: Colors.blueAccent,
-              ),
-              SizedBox(height: 20),
-              Text(
-                "Chaerul Azriel Ardiansyah",
-                style: TextStyle(
-                  fontSize: 20, 
-                  fontWeight: FontWeight.bold,
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                ExcludeSemantics(
+                  child: Icon(
+                    Icons.person,
+                    size: 80,
+                    color: Colors.blue.shade800,
+                  ),
                 ),
-              ),
-              SizedBox(height: 10),
-              Text(
-                "NIM: 1124160129",
-                style: TextStyle(
-                  fontSize: 16, 
-                  color: Colors.grey,
+                const SizedBox(height: 20),
+                const Text(
+                  "Chaerul Azriel Ardiansyah",
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                  ),
                 ),
-              ),
-            ],
+                const SizedBox(height: 10),
+                Text(
+                  "NIM: 1124160129",
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 16,
+                    color: Colors.grey.shade700,
+                  ),
+                ),
+              ],
+            ),
           ),
         ),
       ),
